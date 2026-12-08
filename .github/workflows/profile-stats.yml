@@ -1,0 +1,114 @@
+name: Update profile stats
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 3 * * *" # Daily at 03:23 UTC / 08:23 Pakistan time; runs can be delayed.
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/profile-stats.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-stats
+  cancel-in-progress: false
+
+jobs:
+  update:
+    # Prevent accidental execution with the wrong account after a fork.
+    if: github.repository == 'engmaryamameen/engmaryamameen'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write # Needed only to commit the generated SVGs to this repository.
+    steps:
+      - name: Check out the default branch
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: GitHub overview (light)
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: '{"username":"engmaryamameen","theme":"default","border_radius":12,"card_width":420,"show_icons":true,"hide_rank":true}'
+          path: profile/stats-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          # An explicit version from the action's documented version-pinning example.
+          core_version: "2.1.3"
+          # Keep the previously published cards if GitHub data fetching fails.
+          fail_on_error: "true"
+
+      - name: Language distribution (light)
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: '{"username":"engmaryamameen","theme":"default","border_radius":12,"card_width":420,"layout":"compact","langs_count":6}'
+          path: profile/languages-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          # An explicit version from the action's documented version-pinning example.
+          core_version: "2.1.3"
+          # Keep the previously published cards if GitHub data fetching fails.
+          fail_on_error: "true"
+
+      - name: GitHub overview (dark)
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: '{"username":"engmaryamameen","theme":"github_dark","border_radius":12,"card_width":420,"show_icons":true,"hide_rank":true}'
+          path: profile/stats-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          # An explicit version from the action's documented version-pinning example.
+          core_version: "2.1.3"
+          # Keep the previously published cards if GitHub data fetching fails.
+          fail_on_error: "true"
+
+      - name: Language distribution (dark)
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: '{"username":"engmaryamameen","theme":"github_dark","border_radius":12,"card_width":420,"layout":"compact","langs_count":6}'
+          path: profile/languages-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          # An explicit version from the action's documented version-pinning example.
+          core_version: "2.1.3"
+          # Keep the previously published cards if GitHub data fetching fails.
+          fail_on_error: "true"
+
+      - name: Validate and publish cards
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PYXML'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+
+          names = (
+              "stats-light.svg", "stats-dark.svg",
+              "languages-light.svg", "languages-dark.svg",
+          )
+          for name in names:
+              path = Path("profile") / name
+              text = path.read_text(encoding="utf-8")
+              root = ET.fromstring(text)
+              if root.tag.rsplit("}", 1)[-1] != "svg":
+                  raise ValueError(f"Not an SVG: {path}")
+              if "Something went wrong" in text:
+                  raise ValueError(f"Error card rejected: {path}")
+          PYXML
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/stats-light.svg profile/stats-dark.svg \
+                  profile/languages-light.svg profile/languages-dark.svg
+          if git diff --cached --quiet; then
+            echo "No card changes."
+            exit 0
+          fi
+          git commit -m "chore: refresh profile statistics"
+          # Preserve human edits made after this run checked out the repository.
+          git pull --rebase origin main
+          git push origin HEAD:main
