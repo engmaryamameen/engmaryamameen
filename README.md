@@ -2,7 +2,7 @@
 
 # Maryam Ameen 👋
 
-### FULL-STACK SOFTWARE ENGINEER · PRODUCT ENGINEERING
+### Full-Stack Software Engineer · Product Engineering
 
 **I turn complex product workflows into polished, dependable software.**
 
@@ -21,16 +21,9 @@ From the first user interaction to the API, data layer, and production release, 
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square" alt="AWS" />
 
-<p>
-  <img src="https://img.shields.io/badge/PRODUCT-THINK%20IN%20WORKFLOWS-6C4CF1?style=for-the-badge" alt="Product-minded engineering" />
-  <img src="https://img.shields.io/badge/ENGINEERING-BUILD%20ACROSS%20THE%20STACK-087E8B?style=for-the-badge" alt="Full-stack engineering" />
-  <img src="https://img.shields.io/badge/DELIVERY-SHIP%20AND%20OBSERVE-CA5A18?style=for-the-badge" alt="Production delivery and observability" />
-</p>
-
-[What I bring](#what-i-bring) · [Client delivery](#client-delivery) · [Selected work](#selected-work) · [Technology](#technology) · [Contact](#contact)
+[What I bring](#what-i-bring) · [Client delivery](#client-delivery) · [Selected work](#selected-work) · [Technology](#technology) · [Contact](#contact-and-professional-profiles)
 
 </div>
----
 
 ## ✨ What I bring
 
