@@ -1,145 +1,103 @@
 <div align="center">
 
-# Hi, I'm Maryam Ameen 👋
+# Maryam Ameen
 
-### Senior Software Engineer · Full Stack Developer · SaaS Builder
+### Senior Software Engineer · Full-Stack Developer · SaaS Builder
 
-I build scalable, high-performance web applications with clean UI, strong backend architecture, and production-ready engineering practices.
+**Thoughtful interfaces. Reliable backends. Products built end to end.**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-engmaryamameen.github.io-0A66C2?style=for-the-badge&logo=githubpages&logoColor=white)](https://engmaryamameen.github.io)
-[![GitHub](https://img.shields.io/badge/GitHub-engmaryamameen-181717?style=for-the-badge&logo=github)](https://github.com/engmaryamameen)
-[![Email](https://img.shields.io/badge/Email-eng.maryamameen%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eng.maryamameen@gmail.com)
+I build web products with React, Next.js, TypeScript, and backend systems, with a focus on multi-tenant SaaS, real-time collaboration, and clear user experiences.
+
+[Portfolio](https://portfolio-fawn-kappa-byqhbp9fhm.vercel.app/) · [Email](mailto:eng.maryamameen@gmail.com) · [GitHub](https://github.com/engmaryamameen)
+
+[Selected work](#selected-work) · [Toolkit](#toolkit) · [GitHub activity](#github-activity) · [Connect](#connect)
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+## About
 
-I'm a Senior Software Engineer focused on building modern, scalable, and user-friendly web applications.
+I'm a software engineer based in Lahore, Pakistan. My work spans responsive frontends, backend APIs, authentication, role-based access, and cloud deployment. I enjoy turning complex workflows into products that are straightforward to use and maintain.
 
-- 🚀 Full-stack development with **React, Next.js, Node.js, NestJS, Express, and TypeScript**
-- 🧠 Strong interest in **SaaS platforms, microservices, system design, and clean architecture**
-- ☁️ Experience with **AWS, Docker, PostgreSQL, MongoDB, Redis, Firebase, and CI/CD**
-- 🎨 Passionate about building clean, responsive, and polished UI/UX
-- 💼 Available for freelance and contract opportunities
+**Areas of focus:** multi-tenant SaaS · real-time applications · API architecture · AI-enabled tools
 
----
+**Availability:** freelance and contract opportunities.
 
-## ⭐ Featured Project
+## Selected work
 
-###  [TaskForge](https://github.com/engmaryamameen/TaskForge)
+### 01 / TaskForge
 
-TaskForge includes organization-based project management, real-time collaboration, secure authentication, billing, email notifications, and a polished dashboard UI.
+**A multi-tenant project management platform.**
 
-**Highlights**
+Organization-scoped workspaces, role-based access, Kanban task management, real-time notifications, background jobs, and subscription billing architecture.
 
-- 🏢 Multi-tenant organization management with role-based access control
-- ✅ Kanban-style project and task management
-- 🔔 Real-time in-app notifications using Socket.IO
-- 📧 Email notifications with Nodemailer
-- 🔐 JWT authentication, refresh token rotation, Argon2 password hashing
-- 💳 Stripe billing integration
-- ⚡ Redis-backed caching, rate limiting, and BullMQ workers
-- 🎯 Polished dashboard UI built for portfolio presentation
+`Next.js` `TypeScript` `NestJS` `PostgreSQL` `Redis` `Socket.IO` `Docker`
 
-**Tech Stack**
+[Explore the code](https://github.com/engmaryamameen/TaskForge) · [Open the demo](https://task-forge-demo.vercel.app/)
 
-`Next.js 15` · `React 19` · `TypeScript` · `Tailwind CSS` · `NestJS` · `PostgreSQL` · `TypeORM` · `Redis` · `Socket.IO` · `BullMQ` · `Stripe` · `Docker`
+<a href="https://github.com/engmaryamameen/TaskForge">
+  <img src="https://raw.githubusercontent.com/engmaryamameen/TaskForge/main/screenshots/dashboard/1.png" alt="TaskForge dashboard showing project and task analytics" width="100%" />
+</a>
 
-[Live Demo](https://task-forge-demo.vercel.app/) · [Source Code](https://github.com/engmaryamameen/TaskForge)
+### 02 / Rolemaker
 
----
+**Resume review with traceable feedback.**
 
-## 🛠 Tech Stack
+A self-hosted resume analyzer with source-cited findings, optional job-description matching, and optional local AI review through Ollama. Its built-in synthetic demo runs the rules-based pipeline without requiring personal documents.
 
-### Frontend
+`Next.js` `TypeScript` `FastAPI` `PostgreSQL` `Docker` `Ollama`
 
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=flat-square&logo=redux&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white)
-![MUI](https://img.shields.io/badge/MUI-0081CB?style=flat-square&logo=mui&logoColor=white)
+[Explore the code and setup](https://github.com/engmaryamameen/rolemaker-ai-resume-analyzer)
 
-### Backend
+<details>
+<summary><strong>More projects</strong></summary>
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white)
-![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-CC0000?style=flat-square&logo=rubyonrails&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-02569B?style=flat-square)
+| Project | Focus |
+| :--- | :--- |
+| [Django–JS Model Bridge](https://github.com/engmaryamameen/django-js-model-bridge) | Sharing model definitions and validations between Django and JavaScript. |
+| [CV Maker](https://github.com/engmaryamameen/cv_maker) | An online CV creator. |
+| [Record Keeper](https://github.com/engmaryamameen/record_keeper) | A task and record-keeping application. |
 
-### Databases & Cloud
+</details>
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=flat-square&logo=firebase)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+## Toolkit
 
-### Tools
+| Area | Technologies |
+| :--- | :--- |
+| **Frontend** | TypeScript · JavaScript · React · Next.js · Tailwind CSS |
+| **Backend** | Node.js · NestJS · Express · Ruby on Rails |
+| **Data & infrastructure** | PostgreSQL · MongoDB · Redis · Firebase · AWS · Docker |
+| **Workflow** | Git · GitHub Actions · Postman · Jira · Figma |
 
-![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-
----
-
-## 📌 What I Work On
-
-- Full-stack SaaS applications
-- Real-time dashboards and collaboration tools
-- API architecture and backend systems
-- Authentication, authorization, and multi-tenant systems
-- Clean UI/UX with responsive frontend architecture
-- Cloud deployment and production-ready workflows
-
----
-
-## 📊 GitHub Overview
+## GitHub activity
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/engmaryamameen?style=for-the-badge&logo=github&label=Followers" />
-  <img src="https://img.shields.io/github/stars/engmaryamameen?style=for-the-badge&logo=github&label=Stars" />
-  <img src="https://komarev.com/ghpvc/?username=engmaryamameen&style=for-the-badge&label=Profile+Views" />
+  <img src="https://img.shields.io/github/followers/engmaryamameen?style=for-the-badge&logo=github&label=Followers" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/engmaryamameen?style=for-the-badge&logo=github&label=Stars" alt="GitHub stars" />
+  <img src="https://komarev.com/ghpvc/?username=engmaryamameen&style=for-the-badge&label=Profile+Views" alt="Profile views" />
 </p>
-</div>
+
+<sub>Activity figures describe public GitHub activity; they are not a measure of engineering quality.</sub>
+
+## Connect
+
+For full-stack product development, SaaS applications, or backend work:
+
+**[Portfolio](https://portfolio-fawn-kappa-byqhbp9fhm.vercel.app/) · [Email](mailto:eng.maryamameen@gmail.com) · [Upwork](https://www.upwork.com/freelancers/~0101f3e2fcf90a402c)**
+
+<details>
+<summary>Elsewhere</summary>
+
+[Stack Overflow](https://stackoverflow.com/users/31205644/eng-maryam) · [Fiverr](https://www.fiverr.com/engmaryam_ameen) · [X](https://x.com/EngMaryamAmeen) · [LeetCode](https://leetcode.com/u/Flyc1W8v5L/)
+
+</details>
+
+## Contribution activity
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/engmaryamameen/engmaryamameen/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/engmaryamameen/engmaryamameen/output/github-contribution-grid-snake.svg" />
-    <img alt="Animated snake moving across my GitHub contribution graph" src="https://raw.githubusercontent.com/engmaryamameen/engmaryamameen/output/github-contribution-grid-snake.svg" width="100%" />
+    <img alt="Animated visualization of Maryam's GitHub contributions" src="https://raw.githubusercontent.com/engmaryamameen/engmaryamameen/output/github-contribution-grid-snake.svg" width="100%" />
   </picture>
-</div>
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![Upwork](https://img.shields.io/badge/Upwork-Hire_Me-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~0101f3e2fcf90a402c)
-[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-eng_maryam-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/31205644/eng-maryam)
-[![Fiverr](https://img.shields.io/badge/Fiverr-engmaryam_ameen-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/engmaryam_ameen)
-[![X](https://img.shields.io/badge/X-EngMaryamAmeen-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/EngMaryamAmeen)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Flyc1W8v5L/)
-
-</div>
-
----
-
-<div align="center">
-
-### Thanks for visiting my profile ✨
-
-Building scalable products, one clean commit at a time.
-
 </div>
