@@ -6,7 +6,7 @@
 
 **Thoughtful interfaces. Reliable backends. Products built end to end.**
 
-I build web products with React, Next.js, TypeScript, and backend systems, with a focus on multi-tenant SaaS, real-time collaboration, and clear user experiences.
+React · Next.js · TypeScript · Node.js · PostgreSQL · AWS
 
 [Portfolio](https://portfolio-fawn-kappa-byqhbp9fhm.vercel.app/) · [Email](mailto:eng.maryamameen@gmail.com) · [GitHub](https://github.com/engmaryamameen)
 
@@ -18,46 +18,50 @@ I build web products with React, Next.js, TypeScript, and backend systems, with 
 
 ## About
 
-I'm a software engineer based in Lahore, Pakistan. My work spans responsive frontends, backend APIs, authentication, role-based access, and cloud deployment. I enjoy turning complex workflows into products that are straightforward to use and maintain.
+I'm a software engineer based in Lahore, Pakistan. I build full-stack products across responsive user interfaces, backend APIs, authentication, role-based access, and cloud deployment. I care about making complex workflows easy to use and systems practical to maintain.
 
-**Areas of focus:** multi-tenant SaaS · real-time applications · API architecture · AI-enabled tools
+**Focus areas**
 
-**Availability:** freelance and contract opportunities.
+Multi-tenant SaaS · Real-time applications · API architecture · AI-enabled tools
+
+**Availability**
+
+Freelance and contract opportunities
 
 ## Selected work
 
-### 01 / TaskForge
+### 01 · TaskForge
 
-**A multi-tenant project management platform.**
+**Multi-tenant project and task management**
 
-Organization-scoped workspaces, role-based access, Kanban task management, real-time notifications, background jobs, and subscription billing architecture.
+A project management product organized around isolated workspaces. Teams can manage projects and Kanban tasks, receive real-time notifications, run background jobs, and configure subscription billing.
 
-`Next.js` `TypeScript` `NestJS` `PostgreSQL` `Redis` `Socket.IO` `Docker`
+- **Workspace access:** organization-scoped data and role-based permissions.
+- **Team workflow:** project and Kanban task management with real-time updates.
+- **Supporting services:** background jobs, notifications, and subscription billing.
+- **Built with:** Next.js, React, TypeScript, NestJS, PostgreSQL, Redis, Socket.IO, BullMQ, Stripe, and Docker.
 
-[Explore the code](https://github.com/engmaryamameen/TaskForge) · [Open the demo](https://task-forge-demo.vercel.app/)
+[View TaskForge source](https://github.com/engmaryamameen/TaskForge) · [Open the live demo](https://task-forge-demo.vercel.app/)
 
-<a href="https://github.com/engmaryamameen/TaskForge">
-  <img src="https://raw.githubusercontent.com/engmaryamameen/TaskForge/main/screenshots/dashboard/1.png" alt="TaskForge dashboard showing project and task analytics" width="100%" />
-</a>
+### 02 · Rolemaker
 
-### 02 / Rolemaker
+**Resume feedback with traceable evidence**
 
-**Resume review with traceable feedback.**
+A self-hosted resume analyzer that reports source-cited findings, supports optional job-description matching, and can use a local model through Ollama for AI-assisted review. A synthetic demo exercises the rules-based flow without requiring personal documents.
 
-A self-hosted resume analyzer with source-cited findings, optional job-description matching, and optional local AI review through Ollama. Its built-in synthetic demo runs the rules-based pipeline without requiring personal documents.
+- **Traceability:** findings point back to resume evidence.
+- **Flexible review:** job matching and local AI review are optional.
+- **Privacy-minded demo:** sample data can be used without uploading a personal resume.
+- **Built with:** Next.js, TypeScript, FastAPI, PostgreSQL, Docker, and Ollama.
 
-`Next.js` `TypeScript` `FastAPI` `PostgreSQL` `Docker` `Ollama`
-
-[Explore the code and setup](https://github.com/engmaryamameen/rolemaker-ai-resume-analyzer)
+[View Rolemaker source and setup](https://github.com/engmaryamameen/rolemaker-ai-resume-analyzer)
 
 <details>
 <summary><strong>More projects</strong></summary>
 
-| Project | Focus |
-| :--- | :--- |
-| [Django–JS Model Bridge](https://github.com/engmaryamameen/django-js-model-bridge) | Sharing model definitions and validations between Django and JavaScript. |
-| [CV Maker](https://github.com/engmaryamameen/cv_maker) | An online CV creator. |
-| [Record Keeper](https://github.com/engmaryamameen/record_keeper) | A task and record-keeping application. |
+- [Django–JS Model Bridge](https://github.com/engmaryamameen/django-js-model-bridge) — shared model definitions and validation between Django and JavaScript.
+- [CV Maker](https://github.com/engmaryamameen/cv_maker) — an online CV creator.
+- [Record Keeper](https://github.com/engmaryamameen/record_keeper) — a task and record-keeping application.
 
 </details>
 
